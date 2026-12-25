@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vintage_bg">#FF0A1020</color>
+    <color name="vintage_card">#FF131C33</color>
+    <color name="vintage_raised">#FF1A2542</color>
+    <color name="vintage_brass">#FF8B7CFF</color>
+    <color name="vintage_tan">#FF9BE7F5</color>
+    <color name="vintage_cream">#FFEEF2FF</color>
+    <color name="vintage_muted">#FFA7B6D1</color>
+    <color name="vintage_border">#FF2B3D66</color>
+    <color name="vintage_pass">#FF4ED6A3</color>
+    <color name="vintage_warn">#FFF0B44C</color>
+    <color name="vintage_fail">#FFE85467</color>
+</resources>

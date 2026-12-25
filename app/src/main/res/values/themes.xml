@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyApplication" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/vintage_bg</item>
+        <item name="android:statusBarColor">@color/vintage_bg</item>
+        <item name="android:navigationBarColor">@color/vintage_bg</item>
+        <item name="android:colorAccent">@color/vintage_brass</item>
+        <item name="android:colorPrimary">@color/vintage_brass</item>
+    </style>
+</resources>

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Ultra booster</string>
+    <string name="tile_half_res_label">Half Res</string>
+    <string name="notif_channel_boost">Game Boost Session</string>
+    <string name="notif_channel_res">Resolution Guard</string>
+    <string name="notif_channel_crosshair">Crosshair Overlay</string>
+    <string name="action_restore">Restore</string>
+    <string name="action_stop">Stop</string>
+</resources>
